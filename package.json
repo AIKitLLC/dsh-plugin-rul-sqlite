@@ -1,0 +1,61 @@
+{
+  "name": "@aikit/dsh-plugin-rul-sqlite",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness (dsh) Cordis plugin integrating rul-sqlite (rulite-mcp) persistent codegraph, blast-radius, and task-shaped context tools (95-99% token reduction, sub-ms steady queries).",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "rul-sqlite",
+    "rulite",
+    "codegraph",
+    "mcp"
+  ],
+  "license": "MIT",
+  "author": "AI Kit LLC",
+  "homepage": "https://github.com/AIKitLLC/dsh-plugin-rul-sqlite#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AIKitLLC/dsh-plugin-rul-sqlite.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "default": "./dist/client.js"
+    },
+    "./invariant": {
+      "types": "./dist/invariant.d.ts",
+      "default": "./dist/invariant.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "benchmark": "node scripts/benchmark-rul-sqlite.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.0"
+  }
+}
