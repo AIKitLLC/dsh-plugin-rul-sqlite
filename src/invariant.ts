@@ -1,6 +1,6 @@
-/** Package-owned invariant companion for `@aikit/dsh-plugin-rul-sqlite`. */
+/** Package-owned invariant companion for `@aikitllc/dsh-plugin-rul-sqlite`. */
 
-const PACKAGE_NAME = '@aikit/dsh-plugin-rul-sqlite'
+const PACKAGE_NAME = '@aikitllc/dsh-plugin-rul-sqlite'
 
 export const name = 'tool-rul-sqlite-invariant'
 export const inject = ['invariants'] as const

@@ -1,4 +1,4 @@
-# `@aikit/dsh-plugin-rul-sqlite`
+# `@aikitllc/dsh-plugin-rul-sqlite`
 
 DeepSeek Harness (`dsh`) Cordis plugin integrating [`rul-sqlite`](https://github.com/AIKitLLC/rul-sqlite) (`rulite-mcp`) for sub-millisecond persistent codegraph exploration, semantic + BFS blast-radius analysis, task-shaped file ranking, and ARCADE architectural audits.
 
@@ -21,14 +21,14 @@ Install the `rulite-mcp` binary (from [`AIKitLLC/rul-sqlite`](https://github.com
 
 ```yaml
 - id: tool-rul-sqlite
-  name: "@aikit/dsh-plugin-rul-sqlite"
+  name: "@aikitllc/dsh-plugin-rul-sqlite"
   config:
     binaryPath: rulite-mcp
     defaultBudgetBytes: 4096
     timeoutMs: 30000
 ```
 
-## Measured Benchmark (Baseline `rg` + reading top 8 matched files vs `@aikit/dsh-plugin-rul-sqlite`)
+## Measured Benchmark (Baseline `rg` + reading top 8 matched files vs `@aikitllc/dsh-plugin-rul-sqlite`)
 
 | Codebase | Metric | Baseline (`rg` + 8 files) | `rulite_explore` (4 KB cap) | `rulite_task_context` | `rulite_blast_radius` / `arch` |
 |---|---|---|---|---|---|

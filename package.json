@@ -1,5 +1,5 @@
 {
-  "name": "@aikit/dsh-plugin-rul-sqlite",
+  "name": "@aikitllc/dsh-plugin-rul-sqlite",
   "version": "0.1.0",
   "description": "DeepSeek Harness (dsh) Cordis plugin integrating rul-sqlite (rulite-mcp) persistent codegraph, blast-radius, and task-shaped context tools (95-99% token reduction, sub-ms steady queries).",
   "keywords": [

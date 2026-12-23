@@ -9,7 +9,7 @@
  *
  * Keeps one persistent `rulite-mcp` sidecar per plugin activation and unwinds cleanly on dispose.
  *
- * @module @aikit/dsh-plugin-rul-sqlite
+ * @module @aikitllc/dsh-plugin-rul-sqlite
  */
 
 import { RuliteSidecarClient, type RuliteMetricsSnapshot } from './client.js'

@@ -5,7 +5,7 @@ import { apply, inject, name } from '../src/index.js'
 const RULITE_BIN = process.env.RULITE_MCP_BIN ?? '/Users/tuannguyen/.local/bin/rulite-mcp'
 const SELF_SRC = resolve(import.meta.dirname, '..')
 
-describe('@aikit/dsh-plugin-rul-sqlite', () => {
+describe('@aikitllc/dsh-plugin-rul-sqlite', () => {
   it('exports Cordis metadata and registers 4 tools with cached handle reuse and clean dispose', async () => {
     expect(name).toBe('tool-rul-sqlite')
     expect(inject).toEqual(['tools'])

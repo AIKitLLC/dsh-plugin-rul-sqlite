@@ -133,7 +133,7 @@ export class RuliteSidecarClient {
     this.initPromise = this.rpc('initialize', {
       protocolVersion: '2024-11-05',
       capabilities: {},
-      clientInfo: { name: '@aikit/dsh-plugin-rul-sqlite', version: '0.1.0' },
+      clientInfo: { name: '@aikitllc/dsh-plugin-rul-sqlite', version: '0.1.0' },
     }).then(() => undefined)
 
     return this.initPromise
