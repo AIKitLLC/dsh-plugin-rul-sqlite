@@ -1,5 +1,7 @@
 # `@aikitllc/dsh-plugin-rul-sqlite`
 
+> **Onboard via your AI agent:** Feed [`https://github-atlas.com/onboard.md`](https://github-atlas.com/onboard.md) into Claude Code, Codex, Cursor, or ChatGPT — it routes you straight to the right codegraph, PR review, or `rul-sqlite` integration.
+
 DeepSeek Harness (`dsh`) Cordis plugin integrating [`rul-sqlite`](https://github.com/AIKitLLC/rul-sqlite) (`rulite-mcp`) for sub-millisecond persistent codegraph exploration, semantic + BFS blast-radius analysis, task-shaped file ranking, and ARCADE architectural audits.
 
 ## Tools Registered on `ctx.tools`
